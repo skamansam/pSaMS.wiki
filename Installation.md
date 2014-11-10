@@ -1,6 +1,3 @@
-Getting Started
----------------
-
 ### Requirements
 
 pSaMS requires a working ruby environment. You can [install ruby here](https://www.ruby-lang.org/en/installation/).
