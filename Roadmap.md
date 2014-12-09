@@ -1,3 +1,10 @@
+This is the roadmap for pSaMs. You can find all planned features here. Releases, up until version 3 will follow the following rules:
+  1. Major release versions are for major changes to the core
+  2. Each half-release marks the creation of sub-apps and plugins
+  3. Each minor release after the half-mark will be for bug-fixes
+  4. Each release will be tagged in Git
+
+(All italicized items have been started, but not finished. All emboldened items are finished! All others are features that have not been started.)
 
 -	Release 0.1 "MV" ("Minimal Viable")
   -	*Manage posts*
@@ -59,13 +66,14 @@
 
 -	Release 2.0 "ZedsDead"
 
-  -	Add several js libraries, with on-demand support, via require.js:
+  -	Add dependency logic for plugins
+  -	Add several js library plugins, with on-demand support, via require.js:
     -	**jquery (no module loading support)**
     -	jquery-ui (module loading of components)
     -	**bootstrap** (comes with padrino-admin)
     -	angular (for single-page theme support)
     -	Modernizr support (in case you REALLY want to break the interwebs)
-  -	Theme API (with isolated filepath and namespace)
+  -	Full Theme Plugin API (with isolated filepath and namespace)
   -	Ability to import/export themes via admin console
   -	Domain-Specific Language (DSL) for content
 
