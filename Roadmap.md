@@ -97,13 +97,9 @@ This is the roadmap for pSaMs. You can find all planned features here. Releases,
   -	Theme Packaging for redistribution
   -	DSL for page creation/templates
 
--	Release 3.5
-
+-	Rolling Releases
   -	More filestore backend capabilities:
-  -	SpiderOak
-  -	SugarSync
-
--	Release 4.0
-
+    -	SpiderOak
+    -	SugarSync
   -	Edit site layouts/templates via admin console
   -	Package sub-apps as gems with "psams" namespace (i.e. 'psams-photos') for easy in/exclusion  
