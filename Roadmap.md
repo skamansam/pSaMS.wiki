@@ -1,28 +1,34 @@
-This is the roadmap for pSaMs. You can find all planned features here. Releases, up until version 3 will follow the following rules:
+This is a tentative release schedule. My personal challenge is to hit a release or mid-release every 6 months, so that means version 0.5 should be finished sometime in June 2014 and version 3.0 should come out January 2016. Releases, up until version 3 will follow the following rules:
   1. Major release versions are for major changes to the core
   2. Each half-release marks the creation of sub-apps and plugins
   3. Each minor release after the half-mark will be for bug-fixes
   4. Each release will be tagged in Git
+
+Versions after 3.0 will be deprecated, and pSaMs will be on a rolling-release schedule.
+
+NOTE: I will not support non-free or platform-specific APIs or data sources, such as iCloud, which is iOS only. If you need support for such services, consider becoming a contributer to pSaMS!
+
+All italicized items have been started, but not finished. All emboldened items are finished! All others are features that have not been started.
 
 (All italicized items have been started, but not finished. All emboldened items are finished! All others are features that have not been started.)
 
 -	Release 0.1 "MV" ("Minimal Viable")
   -	*Manage posts*
   -	*Can be authored in several formats*:
-    -	**Plain text**
-    -	[Markdown](github.com/skamansam/pSaMS/issues/2)
-    -	[HTML](github.com/skamansam/pSaMS/issues/3)
+      -	**Plain text**
+      -	[Markdown](github.com/skamansam/pSaMS/issues/2)
+      -	[HTML](github.com/skamansam/pSaMS/issues/3)
   -	[Switcher for editor](github.com/skamansam/pSaMS/issues/1)
   -	[HTML Validator for all pages (javascript/link)](github.com/skamansam/pSaMS/issues/5)
   -	Add View shortcuts (helpers), for use with themes:
-    -	[**Tag Cloud**](github.com/skamansam/pSaMS/issues/6)
-    -	[Category Cloud](github.com/skamansam/pSaMS/issues/12)
+      -	[**Tag Cloud**](github.com/skamansam/pSaMS/issues/6)
+      -	[Category Cloud](github.com/skamansam/pSaMS/issues/12)
   -	[**Category Menu**](github.com/skamansam/pSaMS/issues/13)
   -	[Widget helper](github.com/skamansam/pSaMS/issues/16)
-  -	[**Add a category as an external link**](github.com/skamansam/pSaMS/issues/15)
-  -	[**Sort Categories by sort_by field**](github.com/skamansam/pSaMS/issues/17)
+      -	[**Add a category as an external link**](github.com/skamansam/pSaMS/issues/15)
+      -	[**Sort Categories by sort_by field**](github.com/skamansam/pSaMS/issues/17)
   -	**Enable Tagging**
-    -	**Tag Cloud Widget on sidebar**
+      -	**Tag Cloud Widget on sidebar**
   -	**configure Menu based on Categories**
   -	**Enable basic theme support** (see Themes section)
   -	**Base theme is RBE "Bubbly Blue" theme**
