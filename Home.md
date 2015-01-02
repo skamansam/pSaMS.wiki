@@ -6,6 +6,6 @@ This is really incomplete, but I will posting dev resources here.
   * [Openshift](installation#openshift)
 * [Roadmap](roadmap)
 * Wordpress Compatibility
-* (Creating Plugins)[plugin authoring]
+* [Creating Plugins](plugin authoring)
   * Actions (procedural)
   * Filters (additive)
