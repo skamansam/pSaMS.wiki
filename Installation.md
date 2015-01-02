@@ -20,7 +20,7 @@ rake ar:migrate MIGRATIONS=true
 
 ### Problems?
 
-If the `bundle install` command fails with errors installing the mysql gem, you could try installing the gem manually or removing the line that begins `gem "mysql"` from the file Gemfile. See [Changing Databases](Changing Databases) for more.
+If the `bundle install` command fails with errors installing the mysql gem, you could try installing the gem manually or removing the line that begins `gem "mysql"` from the file Gemfile. See [Changing Databases](#Changing Databases) for more.
 
 ### Running Migrations in Plugins
 
